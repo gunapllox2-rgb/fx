@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="6x-(Li2[2sQlZGm-[Dh|" x="0" y="0"><statement name="HANDLER"><block type="device_show_number" id="V]wQPwSW9E0_CX69$G^r"><value name="number"><shadow type="math_number" id="w?Bgk_llltNx{Z:u-:vE"><field name="NUM">60</field></shadow></value><next><block type="device_show_leds" id="r{0;m?}zb2,I%lnw2-H!"><field name="LEDS">`
+        . . # . . 
+        . # . # . 
+        # . . . # 
+        . # . # . 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="*MYE(,ygu_Byj*/x3xI-"><field name="LEDS">`
+        . # # # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="CDV9M@Ix!hdgcV3tj_mL"><field name="LEDS">`
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        # # # # # 
+        # # . # #
+        `</field></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="wTX1[n;rd$KySA=PpofD" x="251" y="8"><field name="NAME">Button.B</field></block></xml>
